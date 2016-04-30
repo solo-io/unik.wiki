@@ -8,7 +8,7 @@ See the issues filed with a [roadmap](https://github.com/emc-advanced-dev/unik/l
 
 # Maintainers
 **Name** | **Github User**
-_________|_________________
-Scott Weiss|	[@ilackarms](https://github.com/ilackarms)
-Yuval Kohavi|	[@uvgroovy](https://github.com/uvgroovy)
-Idit Levine|	[@ilevine](https://github.com/ilevine)
+-------- | ---------------
+Scott Weiss | [@ilackarms](https://github.com/ilackarms)
+Yuval Kohavi | [@uvgroovy](https://github.com/uvgroovy)
+Idit Levine | [@ilevine](https://github.com/ilevine)
