@@ -1,5 +1,4 @@
-UniK strives to be a responsible OSS project. The project and the EMC Advance Development team is committed to embracing the community to develop the project in all aspects. We hold ourselves at a very high standard in terms of transparency and visibility of the project. If you have questions relating to the project, please either post [Github Issues](https://github.com/emc-advanced-dev/unik/issues), join our Slack channel available by signup through [community.emc.com](https://community.emccode.com)
-emc-advance-dev.slack.com and post questions into #project-unik, or reach out to the maintainers directly.
+UniK strives to be a responsible OSS project. The project and the EMC Cambridge Advance Development team is committed to embracing the community to develop the project in all aspects. We hold ourselves at a very high standard in terms of transparency and visibility of the project. If you have questions relating to the project, please either post [Github Issues](https://github.com/emc-advanced-dev/unik/issues), join our Slack channel available by signup through [community.project-unik.com](https://community.project-unik.com) and post questions into #project-unik, or reach out to the maintainers directly.
 
 # Releases
 See the [milestones](https://github.com/emc-advanced-dev/unik/milestones).
