@@ -2,10 +2,8 @@ Unikernels are lightweight, immutable operating systems compiled specifically to
 
 However, compiling a unikernel is a challenging assignment. It requires rare expertise often absent in application developer’s tool kit. The difficulty of compiling Unikernels may significantly hamper their widespread adoption. I believe that the community will benefit from a straightforward way to build and manage unikernels.
  
-This is why UniK was developed. 
+This is why UniK was developed. ![UniK](http://i.imgur.com/X4hR7Wi.png)
  
-![UniK](http://i.imgur.com/X4hR7Wi.png)
-
 UniK (pronounced you-neek) is a tool for compiling application sources into unikernels -- lightweight bootable disk images -- rather than binaries. UniK runs and manages instances of compiled images across a variety of cloud providers as well as locally on Virtualbox. UniK utilizes a simple docker-like command line interface, making building unikernels as easy as building containers. UniK is built to be easily extensible, allowing - and encouraging - adding support for unikernel compilers and cloud providers.
 
 UniK is fully controllable through a REST API to allow for seamless integration between UniK and orchestration tools such as Kubernetes or Cloud Foundry.
