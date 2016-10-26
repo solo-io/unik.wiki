@@ -39,7 +39,7 @@ Here at project UniK we strongly believe that the future of IoT lies in Unikerne
 Non-secure configuration and services - like telnet or ssh - allow remote access to attackers simply by guessing the password. But Unikernels do not contain such irrelevant services, and usually expose custom configuration services as a web services. Even if those services have default credentials, they are not a shell that can be used to run malware. 
 
 
-In a typical file system, a common attack vector involves placing a file in a strategic location that will cause arbitrary code to run by specifying relative file path as input.But Unikernels typically do not even have a file system when one is not needed. Even in cases when a file system does exist, Unikernels are a single binary that cannot be forked, and no complex operating system is available to execute planted files.
+A “Directory Traversal” attack involves malicious input which results in placing a file outside the application intended directory - usually in a strategic location that will cause arbitrary code to run. But Unikernels typically do not even have a file system when one is not needed. Even in cases when a file system does exist, Unikernels are a single binary that cannot be forked, and no complex operating system is available to execute planted files.
 
 
 Another attack vector, known as “Shell Injection”, occurs when the application runs shell commands that originated from malicious user input. The input can insert the shell’s command separator to execute arbitrary code. This is simply impossible to do in Unikernels, which do not even have shells. 
