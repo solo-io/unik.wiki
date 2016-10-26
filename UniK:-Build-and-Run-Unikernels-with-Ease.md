@@ -16,7 +16,7 @@ Cloud Foundry Integration: To provide the user with a seamless PaaS experience, 
 
 We believe the quintessential use case for unikernels is the advantage they give to smart devices in the Internet of Things. Their airtight security, immutable infrastructure, high performance and light footprint make them the ideal solution for deploying software on embedded devices. To demonstrate this vision for the future of unikernels, we implemented ARM processor support into UniK to run unikernels on the architecture used in most embedded devices such as the Raspberry Pi. 
 
-Today, we are thrilled to share the open source UniK under the Apache 2.0 license. We hope that the community will join us in making the Unikernel a first class citizen in the future cloud ecosystem and emerging market of IoT devices. Please visit our repository at https://github.com/emc-advanced-dev and try our Getting Started with UniK Tutorial https://github.com/emc-advanced-dev/unik/blob/master/docs/getting_started.md 
+Today, we are thrilled to share the open source UniK under the Apache 2.0 license. We hope that the community will join us in making the Unikernel a first class citizen in the future cloud ecosystem and emerging market of IoT devices. Please visit our [repository](https://github.com/emc-advanced-dev/unik) and try our Getting Started with UniK [tutorial] (https://github.com/emc-advanced-dev/unik/blob/master/docs/getting_started.md).
 
 
 By Idit Levine (@Idit_Levine), Office of the CTO & CTO of Cloud Platform Team, EMC 
