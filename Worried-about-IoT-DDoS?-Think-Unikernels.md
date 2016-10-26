@@ -16,7 +16,7 @@ The brain behind Friday’s attack was a piece of malware known as Mirai. The Co
 To fulfill its recruitment function, Mirai performs wide-ranging scans of IP addresses. The purpose of these scans is to locate under-secured IoT devices that could be remotely accessed. This was done simply by guessing the login credentials, mostly by trying known factory default usernames and passwords (such as username: admin, password:password).  
 
 
-The bleak news is that more of these giant hacks could be coming in the near future. At the end of September the hacker responsible for creating the Mirai malware [released its source code](https://hackforums.net/showthread.php?tid=5420472)released its source code, effectively letting anyone build their own attack army using Mirai. It is likely that the Friday attack was launched by some users, and others would soon follow.  
+The bleak news is that more of these giant hacks could be coming in the near future. At the end of September the hacker responsible for creating the Mirai malware [released its source code](https://hackforums.net/showthread.php?tid=5420472), effectively letting anyone build their own attack army using Mirai. It is likely that the Friday attack was launched by some users, and others would soon follow.  
 
 
 <img src="http://i.imgur.com/xSeqUph.png">   
