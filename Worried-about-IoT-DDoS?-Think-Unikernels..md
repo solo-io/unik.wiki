@@ -1,28 +1,30 @@
-On Friday (September 21st 2016) the world became aware of the Internet’s vulnerability, as millions of users found themselves disconnected from their favorite websites, and could not even tweet about it. This massive attack, aimed at the DNS provider Dyn, was famously launched with the help of hacked “Internet of Things” (IoT) devices, such as CCTV video cameras and digital video recorders.
+On Friday (September 21st 2016) the world became aware of the Internet’s vulnerability, as millions of users found themselves disconnected from their favorite websites, and could not even tweet about it. This massive attack, aimed at the DNS provider Dyn, was famously launched with the help of hacked “Internet of Things” (IoT) devices, such as CCTV video cameras and digital video recorders.    
+   
+
 
 
 <img src="http://i.imgur.com/Tw1U3Kn.jpg">   
-_Mirai outbreak: 196,000 infected devices were seen online on Oct. 24. Source: [MalwareTech] (https://intel.malwaretech.com/botnet/mirai/?h=24)._
+_Mirai outbreak: 196,000 infected devices were seen online on Oct. 24. Source: [MalwareTech] (https://intel.malwaretech.com/botnet/mirai/?h=24)._  
 
 
 While Distributed Denial of Service (DDoS) attacks are nothing new, and companies like Dyn are prepared to handle them, Friday’s attack was unusually powerful. In the past hackers would typically hijack old Windows PCs and order them to direct traffic to the target’s website in an attempt to knock it offline. This time, the botnet was made up of a particularly large number of  IoT gadgets. Such devices are abundant and their security is particularly weak. Often users do not think of these gadgets as of computers, and do not bother to take even the simplest security measures, such as changing their default password. Moreover, since these devices are often small and simple, the perception is that they can anyway not cause more than limited damage. That may be true, until one harness many of them to work together. 
 
 
-The brain behind Friday’s attack was a piece of malware known as Mirai. The Command and Control (C&C) code of Mirai was coded in Go, and its bots in C. Like most DDoS malwares, Mirai has two core purposes: to locate and compromise IoT devices to further grow the botnet, and to launch DDoS attacks based on instructions received from a remote C&C.
+The brain behind Friday’s attack was a piece of malware known as Mirai. The Command and Control (C&C) code of Mirai was coded in Go, and its bots in C. Like most DDoS malwares, Mirai has two core purposes: to locate and compromise IoT devices to further grow the botnet, and to launch DDoS attacks based on instructions received from a remote C&C.  
 
 
-To fulfill its recruitment function, Mirai performs wide-ranging scans of IP addresses. The purpose of these scans is to locate under-secured IoT devices that could be remotely accessed. This was done simply by guessing the login credentials, mostly by trying known factory default usernames and passwords (such as username: admin, password:password).
+To fulfill its recruitment function, Mirai performs wide-ranging scans of IP addresses. The purpose of these scans is to locate under-secured IoT devices that could be remotely accessed. This was done simply by guessing the login credentials, mostly by trying known factory default usernames and passwords (such as username: admin, password:password).  
 
 
-The bleak news is that more of these giant hacks could be coming in the near future. At the end of September the hacker responsible for creating the Mirai malware [released its source code](https://hackforums.net/showthread.php?tid=5420472)released its source code, effectively letting anyone build their own attack army using Mirai. It is likely that the Friday attack was launched by some users, and others would soon follow. 
+The bleak news is that more of these giant hacks could be coming in the near future. At the end of September the hacker responsible for creating the Mirai malware [released its source code](https://hackforums.net/showthread.php?tid=5420472)released its source code, effectively letting anyone build their own attack army using Mirai. It is likely that the Friday attack was launched by some users, and others would soon follow.  
 
 
 <img src="http://i.imgur.com/xSeqUph.png">   
-_The Hackforums post that includes links to the Mirai source code._
+_The Hackforums post that includes links to the Mirai source code._  
 
 
 While DDoS attacks from Mirai botnets can be mitigated, there’s no way to avoid being targeted. 
-Mirai targets devices held by unsuspecting users, who could take simple measures to avoid being part of someone’s next attack by taking simple measures, such as changing the password in all their gadgets and disabling their remote (WAN) access. As IoT devices become more abundant, one can hope that  basic security practices like these should become the new norm. However, with billion users around the world, there will always be enough users who either don’t know how to do this, are not aware of the need to do it, or simply don’t care. 
+Mirai targets devices held by unsuspecting users, who could take simple measures to avoid being part of someone’s next attack by taking simple measures, such as changing the password in all their gadgets and disabling their remote (WAN) access. As IoT devices become more abundant, one can hope that  basic security practices like these should become the new norm. However, with billion users around the world, there will always be enough users who either don’t know how to do this, are not aware of the need to do it, or simply don’t care.   
 
 
 **Could such attacks be prevented if IoT devices were running bare metal unikernels?**
