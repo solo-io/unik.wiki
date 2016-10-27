@@ -33,7 +33,7 @@ Mirai targets devices held by unsuspecting users, who could take simple measures
 Unikernels are lightweight, immutable operating systems compiled specifically to run a single application. Unikernel attributes - airtight security, immutable infrastructure, high performance and light footprint make them the ideal solution for deploying software on embedded devices.
 
 
-Here at project [UniK](https://github.com/emc-advanced-dev/unik) we strongly believe that the future of IoT lies in unikernels. One of the reasons for this is that we believe that unikernels would make IoT devices significantly more secure against Malware like Mirai.  
+Here at project [UniK](https://github.com/emc-advanced-dev/unik) we strongly believe that the future of IoT lies in unikernels. One of the reasons for this is that we believe that unikernels would make IoT devices significantly more secure against malware like Mirai.  
 
 
 Non-secure configuration and services - like telnet or ssh - allow remote access to attackers simply by guessing the password. But unikernels do not contain such irrelevant services, and usually expose custom configuration services as a web services. Even if those services have default credentials, they are not a shell that can be used to run malware. 
