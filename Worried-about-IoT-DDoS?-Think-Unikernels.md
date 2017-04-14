@@ -58,4 +58,4 @@ Friday’s attack is a wakeup call for the IoT industry. Clearly, one needs to p
 
     
 
-By Idit Levine ([@Idit_Levine](https://twitter.com/Idit_Levine)) & Yuval Kohavi ([@KohaviYuval] (https://twitter.com/KohaviYuval)) 
+By Idit Levine ([@Idit_Levine](https://twitter.com/Idit_Levine)) & Yuval Kohavi ([@KohaviYuval](https://twitter.com/KohaviYuval)) 
